@@ -1,1 +1,2 @@
 print('dinora')
+print('bekzat')
